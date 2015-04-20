@@ -9,6 +9,4 @@ The power and ground spacing are lined up with KISS ESCs but can be wired to any
 
 The ESC control lines can be routed through the PDB if that is convenient. The pins labeled 1-4 are connected to the signal lines on the pads ESC 1-4. Then you can just use two servo cables to connect all the PWM and power lines to the flight controller.
 
-## Schematic
-
-![https://github.com/peabody124/misc_hardware/blob/master/KISS_PDB/KissPDB.pdf](https://github.com/peabody124/misc_hardware/blob/master/KISS_PDB/KissPDB.pdf)
+[Schematic](https://github.com/peabody124/misc_hardware/blob/master/KISS_PDB/KissPDB.pdf)
